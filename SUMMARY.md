@@ -40,3 +40,11 @@
 * [NIX Shells](shells-and-payloads/nix-shells.md)
 * [Web Shells](shells-and-payloads/web-shells.md)
 * [Detection & Prevention](shells-and-payloads/detection-and-prevention.md)
+
+## Using the Metasploit Framework
+
+***
+
+* [Introduction](introduction.md)
+* [MSF Components](msf-components.md)
+* [MSF Sessions](msf-sessions.md)
