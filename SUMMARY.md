@@ -41,10 +41,17 @@
 * [Web Shells](shells-and-payloads/web-shells.md)
 * [Detection & Prevention](shells-and-payloads/detection-and-prevention.md)
 
-## Using the Metasploit Framework
+## Using Metasploit
 
 ***
 
 * [Introduction](introduction.md)
 * [MSF Components](msf-components.md)
 * [MSF Sessions](msf-sessions.md)
+* [Additional Features](additional-features.md)
+
+## Password Attacks
+
+* [Password Cracking Techniques](password-attacks/password-cracking-techniques.md)
+* [Remote Password Attacks](password-attacks/remote-password-attacks.md)
+* [Extracting Passwords from Windows Systems](password-attacks/extracting-passwords-from-windows-systems.md)
