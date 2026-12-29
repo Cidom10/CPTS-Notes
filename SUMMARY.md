@@ -55,3 +55,4 @@
 * [Password Cracking Techniques](password-attacks/password-cracking-techniques.md)
 * [Remote Password Attacks](password-attacks/remote-password-attacks.md)
 * [Extracting Passwords from Windows Systems](password-attacks/extracting-passwords-from-windows-systems.md)
+* [Extracting Passwords from Linux Systems](password-attacks/extracting-passwords-from-linux-systems.md)
