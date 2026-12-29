@@ -56,3 +56,4 @@
 * [Remote Password Attacks](password-attacks/remote-password-attacks.md)
 * [Extracting Passwords from Windows Systems](password-attacks/extracting-passwords-from-windows-systems.md)
 * [Extracting Passwords from Linux Systems](password-attacks/extracting-passwords-from-linux-systems.md)
+* [Extracting Passwords from the Network](password-attacks/extracting-passwords-from-the-network.md)
